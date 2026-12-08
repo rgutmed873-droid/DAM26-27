@@ -1,0 +1,18 @@
+producto,categoria,region,unidades,precio
+Portátil Pro,Informática,Norte,4,950.0
+Ratón Óptico,Accesorios,Norte,15,20.0
+Monitor 27",Monitores,Norte,6,280.0
+Teclado Mecánico,Accesorios,Norte,10,65.0
+Portátil Pro,Informática,Norte,4,950.0
+Portátil Básico,Informática,Norte,5,520.0
+Monitor 24",Monitores,Norte,,190.0
+Webcam HD,Accesorios,Norte,8,45.0
+Portátil Pro,Informática,Sur,3,950.0
+Monitor 27",Monitores,Sur,5,280.0
+Teclado Mecánico,Accesorios,Sur,12,65.0
+Portátil Básico,Informática,Este,6,520.0
+Monitor 24",Monitores,Este,7,190.0
+Ratón Óptico,Accesorios,Este,20,
+Webcam HD,Accesorios,Este,10,45.0
+Portátil Pro,Informática,Oeste,2,950.0
+Monitor 27",Monitores,Oeste,4,280.0
