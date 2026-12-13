@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWPF>true</UseWPF>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Paquete MVVM visto en clase para ObservableObject y [RelayCommand] -->
+    <PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.0" />
+    <!-- Referencia a nuestra biblioteca de controles personalizados -->
+    <ProjectReference Include="..\ComponentesGC\ComponentesGC.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Copia el archivo JSON de la carta a la carpeta de salida al compilar -->
+    <None Update="Data\carta.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+</Project>

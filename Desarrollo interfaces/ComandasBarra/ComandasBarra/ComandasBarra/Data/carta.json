@@ -1,0 +1,16 @@
+[
+  { "Nombre": "Café solo", "Precio": 1.10, "Categoria": "Bebidas", "ColorHex": "#2563EB" },
+  { "Nombre": "Café con leche", "Precio": 1.30, "Categoria": "Bebidas", "ColorHex": "#2563EB" },
+  { "Nombre": "Cola Cao", "Precio": 1.40, "Categoria": "Bebidas", "ColorHex": "#2563EB" },
+  { "Nombre": "Zumo de naranja", "Precio": 2.00, "Categoria": "Bebidas", "ColorHex": "#2563EB" },
+  { "Nombre": "Agua mineral", "Precio": 0.80, "Categoria": "Bebidas", "ColorHex": "#2563EB" },
+  { "Nombre": "Tostada con aceite", "Precio": 1.50, "Categoria": "Tostadas", "ColorHex": "#D97706" },
+  { "Nombre": "Tostada de tomate", "Precio": 1.80, "Categoria": "Tostadas", "ColorHex": "#D97706" },
+  { "Nombre": "Tostada de jamón", "Precio": 2.80, "Categoria": "Tostadas", "ColorHex": "#D97706" },
+  { "Nombre": "Mollete con manteca", "Precio": 2.20, "Categoria": "Tostadas", "ColorHex": "#D97706" },
+  { "Nombre": "Croissant", "Precio": 1.50, "Categoria": "Bollería", "ColorHex": "#DB2777" },
+  { "Nombre": "Napolitana", "Precio": 1.60, "Categoria": "Bollería", "ColorHex": "#DB2777" },
+  { "Nombre": "Bizcocho casero", "Precio": 1.40, "Categoria": "Bollería", "ColorHex": "#DB2777" },
+  { "Nombre": "Salmorejo", "Precio": 3.50, "Categoria": "Platos", "ColorHex": "#059669" },
+  { "Nombre": "Flamenquín", "Precio": 4.50, "Categoria": "Platos", "ColorHex": "#059669" }
+]

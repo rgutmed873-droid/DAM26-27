@@ -1,0 +1,49 @@
+<!-- UserControl de los botones (-) y (+) -->
+
+<UserControl x:Class="ComponentesGC.SelectorCantidad"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Name="Raiz">
+
+    <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+        <!-- Botón restar -->
+        <Button x:Name="BtnMenos"
+                Content="−"
+                Width="34" Height="34"
+                FontSize="16" FontWeight="SemiBold"
+                Background="#F1F5F9"
+                BorderBrush="#CBD5E1"
+                Click="BtnMenos_Click">
+            <Button.Resources>
+                <!-- Redondeo el botón y fácil de presionar -->
+                <Style TargetType="Border">
+                    <Setter Property="CornerRadius" Value="17"/>
+                </Style>
+            </Button.Resources>
+        </Button>
+
+        <!-- Muestro la propiedad de Valor -->
+        <TextBlock Text="{Binding Valor, ElementName=Raiz}"
+                   MinWidth="34"
+                   FontSize="15" FontWeight="SemiBold"
+                   Foreground="#0F172A"
+                   TextAlignment="Center"
+                   VerticalAlignment="Center"/>
+
+        <!-- Botón sumar -->
+        <Button x:Name="BtnMas"
+                Content="+"
+                Width="34" Height="34"
+                FontSize="16" FontWeight="SemiBold"
+                Background="#F1F5F9"
+                BorderBrush="#CBD5E1"
+                Click="BtnMas_Click">
+            <Button.Resources>
+                <!-- Redondeo el botón y fácil de presionar -->
+                <Style TargetType="Border">
+                    <Setter Property="CornerRadius" Value="17"/>
+                </Style>
+            </Button.Resources>
+        </Button>
+    </StackPanel>
+</UserControl>

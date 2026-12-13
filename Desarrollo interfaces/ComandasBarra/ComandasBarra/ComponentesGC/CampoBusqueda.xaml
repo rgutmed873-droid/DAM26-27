@@ -1,0 +1,48 @@
+<!-- Campo de búsqueda (icono lupa, caja de texto y botón borrar) -->
+<UserControl x:Class="ComponentesGC.CampoBusqueda"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Name="Raiz">
+
+    <Border CornerRadius="18"
+            BorderThickness="1"
+            BorderBrush="#CBD5E1"
+            Background="White"
+            Padding="12,6">
+        <DockPanel>
+            <!-- Icono de la lupa -->
+            <TextBlock DockPanel.Dock="Left"
+                       Text="&#xE721;"
+                       FontFamily="Segoe Fluent Icons, Segoe MDL2 Assets"
+                       Foreground="#64748B"
+                       VerticalAlignment="Center"/>
+
+            <!-- Botón para borrar el texto (esta invisible si no hay texto) -->
+            <Button x:Name="Borrar"
+                    DockPanel.Dock="Right"
+                    Content="✕"
+                    Background="Transparent"
+                    BorderThickness="0"
+                    Foreground="#64748B"
+                    Visibility="Collapsed"
+                    Click="Borrar_Click"/>
+
+            <!-- Texto de ayuda que aparece cuando el campo está vacío -->
+            <Grid Margin="8,0">
+                <TextBlock x:Name="Marcador"
+                           Foreground="#94A3B8"
+                           VerticalAlignment="Center"
+                           IsHitTestVisible="False"
+                           Text="{Binding TextoMarcador, ElementName=Raiz}"/>
+
+                <!-- Actualiza el texto letra a letra cuando se escribe -->
+                <TextBox x:Name="Caja"
+                         Background="Transparent"
+                         BorderThickness="0"
+                         VerticalAlignment="Center"
+                         KeyDown="Caja_KeyDown"
+                         Text="{Binding Texto, ElementName=Raiz, UpdateSourceTrigger=PropertyChanged}"/>
+            </Grid>
+        </DockPanel>
+    </Border>
+</UserControl>
